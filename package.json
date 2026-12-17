@@ -19,13 +19,13 @@
     "i18n",
     "typography"
   ],
-  "homepage": "https://github.com/OWNER/dsh-uyghur-rtl#readme",
+  "homepage": "https://github.com/Moldur-Dev/dsh-uyghur-rtl#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OWNER/dsh-uyghur-rtl.git"
+    "url": "git+https://github.com/Moldur-Dev/dsh-uyghur-rtl.git"
   },
   "bugs": {
-    "url": "https://github.com/OWNER/dsh-uyghur-rtl/issues"
+    "url": "https://github.com/Moldur-Dev/dsh-uyghur-rtl/issues"
   },
   "exports": {
     ".": "./index.js",
