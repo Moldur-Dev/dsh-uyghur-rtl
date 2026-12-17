@@ -25,6 +25,20 @@
 - 或者命令行：`dsh plugin add https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz`
 - 也可以直接从仓库安装：`dsh plugin add github:Moldur-Dev/dsh-uyghur-rtl`
 
+### 让 AI 帮你安装
+
+把下面这段发给 DSH 里的 AI 助手：
+
+```text
+请帮我安装 DeepSeek Harness 插件 dsh-uyghur-rtl（维吾尔文 RTL/LTR 方向切换与 UKIJ CJK 字体）。
+
+仓库：https://github.com/Moldur-Dev/dsh-uyghur-rtl
+安装包：https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz
+
+请用插件管理安装这个安装包并启用它；如果插件管理只接受本地目录，请先下载并解压这个 tgz，再安装解压出来的目录。安装完成后告诉我结果，并提醒我重启 DSH、刷新页面。如果安装失败，请把完整报错发给我，不要改动其他插件。
+```
+
+
 ## 使用
 
 1. 在插件管理中启用“维吾尔文方向与字体”。
