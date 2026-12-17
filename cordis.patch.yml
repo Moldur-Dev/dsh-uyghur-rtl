@@ -1,0 +1,4 @@
+- insert:
+    - id: uyghur-rtl
+      name: 'dsh-uyghur-rtl'
+      config: {}

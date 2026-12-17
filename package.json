@@ -1,0 +1,63 @@
+{
+  "name": "dsh-uyghur-rtl",
+  "version": "1.0.4",
+  "description": "RTL/LTR direction toggle for DeepSeek Harness conversation and composer text, with UKIJ CJK typography for Uyghur readers.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Shadiman",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "uyghur",
+    "uyghurche",
+    "rtl",
+    "ltr",
+    "bidi",
+    "ukij",
+    "cjk",
+    "i18n",
+    "typography"
+  ],
+  "homepage": "https://github.com/OWNER/dsh-uyghur-rtl#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/dsh-uyghur-rtl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OWNER/dsh-uyghur-rtl/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-180.png",
+    "README.md",
+    "assets/UKIJCJK.ttf",
+    "assets/UKIJCJK.LICENSE.txt"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

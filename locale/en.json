@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Uyghur text direction and font",
+    "description": "Adds an RTL/LTR toggle to the conversation and composer, and displays conversation text with the UKIJ CJK font for Uyghur readers. The chosen direction is remembered on this device; code blocks and formulas stay left-to-right."
+  }
+}

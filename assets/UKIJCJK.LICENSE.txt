@@ -1,0 +1,11 @@
+UKIJ CJK (UKIJCJK.ttf)
+Version 3.10, April 10, 2011
+Designer: Tursun Sultan
+Vendor: Uyghur Computer Science Association
+
+Embedded copyright and distribution notice from the font's name table:
+  Copyright: Uyghur Computer Science Association. Free distributed and all rights reserved. http://www.ukij.org
+  Trademark: Uyghur Computer Science Association
+
+The font file is redistributed unmodified for local display of Uyghur text by this plugin.
+Consult http://www.ukij.org for the authoritative terms from the font's publisher.
