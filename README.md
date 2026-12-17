@@ -14,8 +14,16 @@
 
 ## 安装
 
-- 在 DSH 里：**插件 → 添加插件**，输入 `dsh-uyghur-rtl`，安装后启用；或者直接 `dsh plugin add dsh-uyghur-rtl`。
-- 注意：`dsh plugin add` 不会装 24 小时内发布的版本；刚发布想立刻试，写明确版本号 `dsh-uyghur-rtl@1.0.4`。
+当前通过 GitHub Release 分发（尚未发布到 npm）：
+
+- 在 DSH 里：**插件 → 添加插件**，填入下面的 Release 包地址，安装后启用：
+
+  ```
+  https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz
+  ```
+
+- 或者命令行：`dsh plugin add https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz`
+- 也可以直接从仓库安装：`dsh plugin add github:Moldur-Dev/dsh-uyghur-rtl`
 
 ## 使用
 
