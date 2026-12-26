@@ -1,6 +1,6 @@
 {
   "name": "dsh-uyghur-rtl",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "RTL/LTR direction toggle for DeepSeek Harness conversation and composer text, with UKIJ CJK typography for Uyghur readers.",
   "type": "module",
   "license": "MIT",

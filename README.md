@@ -7,7 +7,8 @@
 - **方向切换按钮**：在输入框工具栏（模型选择器左侧）显示 `LTR` / `RTL` 按钮。点击即可在从左到右和从右到左之间切换。
 - **设置项**：在 **设置 → 通用** 中提供“文字方向”一行，包含 `LTR` / `RTL` 两个选项，方便在任意页面切换。
 - **对话内容**：切换后，只有消息里的文字内容按所选方向排版（段落、列表、引用、表格等）。消息本身的位置与布局不变：用户消息气泡仍在右侧，助手消息仍占满内容列，操作按钮行、时间戳、附件行都不移动。
-- **输入框**：只有输入框里的文字内容（以及占位提示、光标方向）随所选方向切换，并使用 UKIJ CJK 字体。输入框下方的控制条（添加附件、模式、权限、模型选择、发送，以及本插件的 `LTR`/`RTL` 按钮）始终保持在从左到右的位置和顺序，不做镜像。
+- **输入框**：输入框里的文字、占位提示、光标和输入方向随所选方向切换，并使用 UKIJ CJK 字体。输入框下方的控制条（添加附件、模式、权限、模型选择、发送，以及本插件的 `LTR`/`RTL` 按钮）始终保持在从左到右的位置和顺序，不做镜像。
+- **思考过程**：RTL 模式下助手回复里的思考/推理过程保持原有的从左到右显示，不跟着正文变成 RTL。
 - **代码与公式**：Markdown 代码块、行内代码、KaTeX 公式，以及工具卡片中的终端输出、diff、文件读取块保持从左到右，并使用原有的等宽/数学字体。
 - **字体**：对话内容和输入框优先使用系统已安装的 `UKIJ CJK` 字体；如果系统没有安装，插件会通过本机 Host 路由加载内置的 `assets/UKIJCJK.ttf`。
 - **持久化**：方向选择保存在浏览器 `localStorage` 的 `dsh.uyghur-rtl.direction` 键中，刷新页面或重启后仍然保留。
@@ -19,10 +20,10 @@
 - 在 DSH 里：**插件 → 添加插件**，填入下面的 Release 包地址，安装后启用：
 
   ```
-  https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz
+  https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.5/dsh-uyghur-rtl-1.0.5.tgz
   ```
 
-- 或者命令行：`dsh plugin add https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz`
+- 或者命令行：`dsh plugin add https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.5/dsh-uyghur-rtl-1.0.5.tgz`
 - 也可以直接从仓库安装：`dsh plugin add github:Moldur-Dev/dsh-uyghur-rtl`
 
 ### 让 AI 帮你安装
@@ -33,7 +34,7 @@
 请帮我安装 DeepSeek Harness 插件 dsh-uyghur-rtl（维吾尔文 RTL/LTR 方向切换与 UKIJ CJK 字体）。
 
 仓库：https://github.com/Moldur-Dev/dsh-uyghur-rtl
-安装包：https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.4/dsh-uyghur-rtl-1.0.4.tgz
+安装包：https://github.com/Moldur-Dev/dsh-uyghur-rtl/releases/download/v1.0.5/dsh-uyghur-rtl-1.0.5.tgz
 
 请用插件管理安装这个安装包并启用它；如果插件管理只接受本地目录，请先下载并解压这个 tgz，再安装解压出来的目录。安装完成后告诉我结果，并提醒我重启 DSH、刷新页面。如果安装失败，请把完整报错发给我，不要改动其他插件。
 ```

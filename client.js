@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-uyghur-rtl',
+  id: 'dsh-uyghur-rtl',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -190,60 +190,66 @@ window.__ModuleLoader__.load({
    every row keeps its host layout: a user bubble stays right-aligned in its
    row, the action rows and the flow column keep their geometry, and only the
    text inside them reads right to left. */
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) {
   direction: rtl;
 }
 
-/* Code-like content and formulas remain LTR inside those surfaces. */
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) :is(pre, code, kbd, samp, .md-code-block, [data-terminal], [data-diff], [data-read], .katex) {
+/* Reasoning / thinking rows stay in their host LTR presentation when RTL is on. */
+html[data-uyghur-direction='rtl'] [data-chat-flow] [data-variant='think'] {
   direction: ltr;
   unicode-bidi: isolate;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) blockquote {
+/* Code-like content and formulas remain LTR inside those surfaces. */
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) :is(pre, code, kbd, samp, .md-code-block, [data-terminal], [data-diff], [data-read], .katex) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) blockquote {
   border-left: 0;
   border-right: 2px solid var(--dsw-alias-label-caption);
   padding-left: 0;
   padding-right: 14px;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) [data-markdown-variant='compact'] blockquote {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) [data-markdown-variant='compact'] blockquote {
   padding-right: 8px;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) :is(ul, ol) {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) :is(ul, ol) {
   padding-left: 0;
   padding-right: 18px;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) :is(ul, ol) ol {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) :is(ul, ol) ol {
   padding-right: 0;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) input[type='checkbox'] {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) input[type='checkbox'] {
   margin-left: 8px;
   margin-right: 0;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) a > svg {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) a > svg {
   margin-right: 0;
   margin-left: 5px;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) .md-table-wide {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) .md-table-wide {
   margin-left: 0;
   margin-right: calc(-1 * var(--dsh-table-lead));
   padding-left: 0;
   padding-right: var(--dsh-table-lead);
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) table th:first-child,
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) table td:first-child {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) table th:first-child,
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) table td:first-child {
   padding-left: 16px;
   padding-right: 0;
 }
 
-html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step'], [data-message-bubble]) table td:last-child {
+html[data-uyghur-direction='rtl'] [data-chat-flow] :is([data-chat-flow-kind='assistant-step']:not([data-chat-group-part='reasoning']), [data-message-bubble]) table td:last-child {
   padding-right: 16px;
   padding-left: 0;
 }
@@ -257,6 +263,12 @@ html[data-uyghur-direction='rtl'] [data-composer-card] [data-composer-input] {
   direction: rtl;
   text-align: right;
   padding: 4px 14px 0 8px;
+}
+
+html[data-uyghur-direction='rtl'] [data-composer-card] [data-composer-input] p,
+html[data-uyghur-direction='rtl'] [data-composer-card] [data-composer-input] [dir] {
+  direction: rtl !important;
+  text-align: right;
 }
 
 html[data-uyghur-direction='rtl'] [data-composer-card] [data-composer-placeholder] {
@@ -407,7 +419,7 @@ html[data-uyghur-direction='rtl'] [data-composer-card] [data-composer-placeholde
         ctx.effect(() => ctx.locale.register(NS, { zh, en, ug }), 'uyghur-rtl: dictionaries')
         ctx.effect(() => {
           const tag = document.createElement('style')
-          tag.dataset.plugin = '@local/dsh-uyghur-rtl'
+          tag.dataset.plugin = 'dsh-uyghur-rtl'
           tag.textContent = CSS
           document.head.appendChild(tag)
           return () => { tag.remove() }
